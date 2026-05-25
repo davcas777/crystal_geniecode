@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 60" width="170" height="30">
+  <g fill="#1B3A6B" font-family="Arial Black, system-ui, sans-serif" font-weight="900">
+    <!-- Diamond mark -->
+    <path d="M16 14 L32 30 L16 46 L0 30 Z" />
+    <path d="M16 14 L32 30 L16 46 L0 30 Z" fill="#0072CE" opacity="0.35" transform="translate(2,2)"/>
+    <text x="44" y="44" font-size="40" letter-spacing="0.5">CRYSTAL</text>
+  </g>
+</svg>
